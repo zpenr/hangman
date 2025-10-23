@@ -1,20 +1,20 @@
-from word import Word
-from gallows import Gallows
-from game import game
+import word
+import gallows
+import game
 from words import NOUNS
 
 def main():
     words = NOUNS
     while True:
-        try: 
+        # try: 
             print("""Добро пожаловать в игру hangman
     1 - выйти       2 - начать новую игру""")
             start = int(input())
             if start==2:
-                game(words=NOUNS) 
+                game.game() 
                 print('='*30)     
             else: break 
-        except: 
+        # except: 1
             print("Вы ввели неверное значение")
     
 
